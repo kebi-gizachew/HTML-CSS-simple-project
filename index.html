@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Social links profile</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: hsl(0, 0%, 8%);
+      margin: 0;
+      display:flex;
+      flex-direction: column;
+      gap:30px;
+      align-items: center;
+      justify-content: center;
+      width:100%;
+      height:100vh;
+    }
+    .hero-section{
+      background-color: hsl(0, 0%, 12%);
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      color: white;
+      width:20%;
+      height:55%;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      padding:45px;
+    }
+
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    .hero-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto;
+      margin-bottom:30px;
+    }
+    .hero-name {
+      text-align: center;
+      font-size: 30px;
+      margin: 0 auto;
+      width:100%;
+      margin-bottom:10px;
+    }
+    .hero-para {
+      text-align: center;
+      font-size: 16px;
+      color: hsl(75, 94%, 57%);
+      margin: 0 auto;
+      width:100%;
+      margin-bottom:30px;
+    }
+    .hero-light {
+      text-align: center;
+      font-size: 14px;
+      color: hsl(0, 0%, 45%);
+      margin: 0 auto;
+      width:100%;
+      margin-bottom:30px;
+    }
+    .social-button {
+      background-color: hsl(0, 0%, 20%);
+      color: white;
+      border: none;
+      border-radius: 7px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      margin-bottom: 13px;
+      cursor: pointer;
+      font-size: 14px;
+      width:100%;
+      height:500px;
+    }
+    .social-button:hover {
+      background-color: hsl(75, 94%, 57%);
+      color:black
+    }
+    @media screen and (max-width: 600px) {
+      .hero-section{
+        margin:auto;
+        width:80%;
+        height:80%;
+        padding:20px;
+        margin-bottom:0px;
+      }
+      .hero-img{
+        width: 100px;
+        height: 100px;
+        margin-top:20px;
+      }
+    .social-button {
+        height:100px;
+        width:80%;
+    } 
+    body{
+      padding-bottom:10px;
+    }
+    .social-button:hover {
+      background-color: hsl(75, 94%, 57%);
+      color:black
+    }
+  }
+  </style>
+</head>
+<body>
+  <div class="hero-section">
+  <img class="hero-img" src="./assets/images/avatar-jessica.jpeg" alt="Profile Picture of Jessica Randall">
+  <h1 class="hero-name">Jessica Randall</h1>
+  <p class="hero-para">London, United Kingdom</p>
+  <p class="hero-light">"Front-end developer and avid reader."</p>
+
+  <button class="social-button">GitHub</button>
+  <button class="social-button">Frontend Mentor</button>
+  <button class="social-button">LinkedIn</button>
+  <button class="social-button">Twitter</button>
+  <button class="social-button">Instagram</button>
+  </div>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Kebron</a>.
+  </div>
+</body>
+</html>
